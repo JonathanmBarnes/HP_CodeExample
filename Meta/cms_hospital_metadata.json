@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "last_successful_run_at": "2026-06-16T16:40:48.151447+00:00",
+  "datasets": {
+    "x663-bwbj": {
+      "dataset_id": "x663-bwbj",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/f086b4b7fc9d628f08e70ade47dff3c5_1776974758/ASCQR_OAS_CAHPS_STATE.csv",
+      "output_path": "Data/x663-bwbj_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 56,
+      "column_count": 22,
+      "processed_at": "2026-06-16T16:40:45.836021+00:00"
+    },
+    "axe7-s95e": {
+      "dataset_id": "axe7-s95e",
+      "title": "Ambulatory Surgical Center Quality Measures - State",
+      "modified": "2025-12-16",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3aea2dfaeae85c44017441b184aeb6d_1770163558/ASC_State.csv",
+      "output_path": "Data/axe7-s95e_ambulatory_surgical_center_quality_measures_state.csv",
+      "row_count": 54,
+      "column_count": 34,
+      "processed_at": "2026-06-16T16:40:45.836310+00:00"
+    },
+    "48nr-hqxx": {
+      "dataset_id": "48nr-hqxx",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - Facility",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/8392b7d74209bb3dc54ff1b09635e733_1776974747/ASCQR_OAS_CAHPS_BY_ASC.csv",
+      "output_path": "Data/48nr-hqxx_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 4633,
+      "column_count": 30,
+      "processed_at": "2026-06-16T16:40:45.836434+00:00"
+    },
+    "tqkv-mgxq": {
+      "dataset_id": "tqkv-mgxq",
+      "title": "Comprehensive Care For Joint Replacement Model - Provider Data",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/c1017e56164f4774560619c9020116fa_1770163562/CJR_Quality_Reporting_January_2026_Production_File.csv",
+      "output_path": "Data/tqkv-mgxq_comprehensive_care_for_joint_replacement_model_provider_data.csv",
+      "row_count": 320,
+      "column_count": 18,
+      "processed_at": "2026-06-16T16:40:45.836381+00:00"
+    },
+    "tf3h-mrrs": {
+      "dataset_id": "tf3h-mrrs",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for ambulatory surgical centers - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/65a38069cc48376e9f519a3609424537_1776974753/ASCQR_OAS_CAHPS_NATIONAL.csv",
+      "output_path": "Data/tf3h-mrrs_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 1,
+      "column_count": 21,
+      "processed_at": "2026-06-16T16:40:45.836474+00:00"
+    },
+    "wue8-3vwe": {
+      "dataset_id": "wue8-3vwe",
+      "title": "Ambulatory Surgical Center Quality Measures - National",
+      "modified": "2025-12-16",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/43dcc3212bfab34ac186ac2e19196b09_1770163554/ASC_National.csv",
+      "output_path": "Data/wue8-3vwe_ambulatory_surgical_center_quality_measures_national.csv",
+      "row_count": 1,
+      "column_count": 37,
+      "processed_at": "2026-06-16T16:40:45.836513+00:00"
+    },
+    "4jcv-atw7": {
+      "dataset_id": "4jcv-atw7",
+      "title": "Ambulatory Surgical Center Quality Measures - Facility",
+      "modified": "2025-12-16",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/dd03994fc93e296bb0297f1cd43cc987_1770163552/ASC_Facility.csv",
+      "output_path": "Data/4jcv-atw7_ambulatory_surgical_center_quality_measures_facility.csv",
+      "row_count": 5711,
+      "column_count": 47,
+      "processed_at": "2026-06-16T16:40:45.989106+00:00"
+    },
+    "y9us-9xdf": {
+      "dataset_id": "y9us-9xdf",
+      "title": "Footnote Crosswalk",
+      "modified": "2025-09-18",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/f29bb7c812e242f6edfef0a4b7d0eaca_1760630713/Footnote_Crosswalk.csv",
+      "output_path": "Data/y9us-9xdf_footnote_crosswalk.csv",
+      "row_count": 32,
+      "column_count": 2,
+      "processed_at": "2026-06-16T16:40:46.087370+00:00"
+    },
+    "xrgf-x36b": {
+      "dataset_id": "xrgf-x36b",
+      "title": "Table 2: FY2024 Distribution of Net Change in Base Operating DRG Payment Amount",
+      "modified": "2025-12-09",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/c9c4b48e76ed7ca1e965bd39959d497b_1770163573/FY2024_Distribution_of_Net_Change_in_Base_Op_DRG_Payment_Amt.csv",
+      "output_path": "Data/xrgf-x36b_table_2_fy2024_distribution_of_net_change_in_base_operating_drg_payment_amount.csv",
+      "row_count": 13,
+      "column_count": 2,
+      "processed_at": "2026-06-16T16:40:46.097486+00:00"
+    },
+    "muwa-iene": {
+      "dataset_id": "muwa-iene",
+      "title": "CMS Medicare PSI-90 and component measures - six-digit estimate dataset",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/84bd78c1b4e386185bcef2af963d8cf9_1777413948/CMS_PSI_6_decimal_file.csv",
+      "output_path": "Data/muwa-iene_cms_medicare_psi_90_and_component_measures_six_digit_estimate_dataset.csv",
+      "row_count": 52360,
+      "column_count": 13,
+      "processed_at": "2026-06-16T16:40:46.097551+00:00"
+    },
+    "bs2r-24vh": {
+      "dataset_id": "bs2r-24vh",
+      "title": "Complications and Deaths - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/247bb4364e310313773d74ccb0fb3231_1776974771/Complications_and_Deaths-State.csv",
+      "output_path": "Data/bs2r-24vh_complications_and_deaths_state.csv",
+      "row_count": 1120,
+      "column_count": 10,
+      "processed_at": "2026-06-16T16:40:46.102356+00:00"
+    },
+    "qqw3-t4ie": {
+      "dataset_id": "qqw3-t4ie",
+      "title": "Complications and Deaths - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/aba37eca11edcd4272afff9e6dc78bda_1776974767/Complications_and_Deaths-National.csv",
+      "output_path": "Data/qqw3-t4ie_complications_and_deaths_national.csv",
+      "row_count": 20,
+      "column_count": 10,
+      "processed_at": "2026-06-16T16:40:46.101834+00:00"
+    },
+    "u625-zae7": {
+      "dataset_id": "u625-zae7",
+      "title": "Table 3: FY2024 Percent Change in Medicare Payments",
+      "modified": "2025-12-09",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/3d267e89dc34ca3a928554b9c73775ef_1770163577/FY2024_Percent_Change_in_Medicare_Payments.csv",
+      "output_path": "Data/u625-zae7_table_3_fy2024_percent_change_in_medicare_payments.csv",
+      "row_count": 23,
+      "column_count": 2,
+      "processed_at": "2026-06-16T16:40:46.105673+00:00"
+    },
+    "5gv4-jwyv": {
+      "dataset_id": "5gv4-jwyv",
+      "title": "Table 1: FY2024 Net Change in Base Operating DRG Payment Amount",
+      "modified": "2025-12-09",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/1b4d8a2b70cd651403cf1c4f8e545088_1770163575/FY2024_Net_Change_in_Base_Op_DRG_Payment_Amt.csv",
+      "output_path": "Data/5gv4-jwyv_table_1_fy2024_net_change_in_base_operating_drg_payment_amount.csv",
+      "row_count": 33,
+      "column_count": 2,
+      "processed_at": "2026-06-16T16:40:46.117372+00:00"
+    },
+    "ynj2-r877": {
+      "dataset_id": "ynj2-r877",
+      "title": "Complications and Deaths - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/6af7c44d77436e5a1caac3ce39a83fe9_1777413950/Complications_and_Deaths-Hospital.csv",
+      "output_path": "Data/ynj2-r877_complications_and_deaths_hospital.csv",
+      "row_count": 95840,
+      "column_count": 18,
+      "processed_at": "2026-06-16T16:40:46.152573+00:00"
+    },
+    "vtqa-m4zn": {
+      "dataset_id": "vtqa-m4zn",
+      "title": "Table 4: FY2024 Value-Based Incentive Payment Amount",
+      "modified": "2025-12-09",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/ba15e25a73a051dbb3435458af7eb96d_1770163578/FY2024_Value_Based_Incentive_Payment_Amount.csv",
+      "output_path": "Data/vtqa-m4zn_table_4_fy2024_value_based_incentive_payment_amount.csv",
+      "row_count": 25,
+      "column_count": 2,
+      "processed_at": "2026-06-16T16:40:46.182914+00:00"
+    },
+    "84jm-wiui": {
+      "dataset_id": "84jm-wiui",
+      "title": "Patient survey (HCAHPS) - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/e4ca53701c73500a3188874f2bbd2854_1776974786/HCAHPS-State.csv",
+      "output_path": "Data/84jm-wiui_patient_survey_hcahps_state.csv",
+      "row_count": 2856,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:46.410173+00:00"
+    },
+    "yd3s-jyhd": {
+      "dataset_id": "yd3s-jyhd",
+      "title": "Healthcare Associated Infections - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/a87585b27c50c3899eec6a857958a5f0_1776974791/Healthcare_Associated_Infections-National.csv",
+      "output_path": "Data/yd3s-jyhd_healthcare_associated_infections_national.csv",
+      "row_count": 6,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:46.424195+00:00"
+    },
+    "s5pj-hua3": {
+      "dataset_id": "s5pj-hua3",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/fdc286f2f60134775fa4b7f7b249b075_1776974797/OQR_OAS_CAHPS_NATIONAL.csv",
+      "output_path": "Data/s5pj-hua3_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 15,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:46.468669+00:00"
+    },
+    "99ue-w85f": {
+      "dataset_id": "99ue-w85f",
+      "title": "Patient survey (HCAHPS) - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/08eefc5ab7c6cce7b3555fd79b0d8eec_1776974784/HCAHPS-National.csv",
+      "output_path": "Data/99ue-w85f_patient_survey_hcahps_national.csv",
+      "row_count": 51,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:46.468607+00:00"
+    },
+    "k2ze-bqvw": {
+      "dataset_id": "k2ze-bqvw",
+      "title": "Healthcare Associated Infections - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/27986ce2f1193d3fcad7fa1bddc93c3b_1776974793/Healthcare_Associated_Infections-State.csv",
+      "output_path": "Data/k2ze-bqvw_healthcare_associated_infections_state.csv",
+      "row_count": 1008,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:46.468955+00:00"
+    },
+    "6pfg-whmx": {
+      "dataset_id": "6pfg-whmx",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/5c995348b26c08179f1149d3b07dcb70_1776974800/OQR_OAS_CAHPS_STATE.csv",
+      "output_path": "Data/6pfg-whmx_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 840,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:46.530608+00:00"
+    },
+    "z8ax-x9j1": {
+      "dataset_id": "z8ax-x9j1",
+      "title": "Complications and Unplanned Hospital Visits - PPS-Exempt Cancer Hospital - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/bc386a698d7a9b8d09bf37a73371a899_1776974804/PCH_Complications_Unplanned_Hospital_Visits_HOSPITAL.csv",
+      "output_path": "Data/z8ax-x9j1_complications_and_unplanned_hospital_visits_pps_exempt_cancer_hospital_hospital.csv",
+      "row_count": 44,
+      "column_count": 18,
+      "processed_at": "2026-06-16T16:40:46.566932+00:00"
+    },
+    "77hc-ibv8": {
+      "dataset_id": "77hc-ibv8",
+      "title": "Healthcare Associated Infections - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/43825e12dc0c923df9ba5cbdf473c9d5_1777413954/Healthcare_Associated_Infections-Hospital.csv",
+      "output_path": "Data/77hc-ibv8_healthcare_associated_infections_hospital.csv",
+      "row_count": 172512,
+      "column_count": 15,
+      "processed_at": "2026-06-16T16:40:46.576021+00:00"
+    },
+    "jfnd-nl7s": {
+      "dataset_id": "jfnd-nl7s",
+      "title": "Complications and Unplanned Hospital Visits - PPS-Exempt Cancer Hospital - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/6a91b2a437ea47e61cd34c975dd54729_1776974806/PCH_Complications_Unplanned_Hospital_Visits_NATIONAL.csv",
+      "output_path": "Data/jfnd-nl7s_complications_and_unplanned_hospital_visits_pps_exempt_cancer_hospital_national.csv",
+      "row_count": 4,
+      "column_count": 9,
+      "processed_at": "2026-06-16T16:40:46.580744+00:00"
+    },
+    "xubh-q36u": {
+      "dataset_id": "xubh-q36u",
+      "title": "Hospital General Information",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/893c372430d9d71a1c52737d01239d47_1777413958/Hospital_General_Information.csv",
+      "output_path": "Data/xubh-q36u_hospital_general_information.csv",
+      "row_count": 5432,
+      "column_count": 38,
+      "processed_at": "2026-06-16T16:40:46.666637+00:00"
+    },
+    "5hk7-b79m": {
+      "dataset_id": "5hk7-b79m",
+      "title": "Medicare Spending Per Beneficiary - Hospital Additional Decimal Places",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/500f70bcb6c65433c00a96af0e0c0430_1770163607/HOSPITAL_QUARTERLY_MSPB_6_DECIMALS.csv",
+      "output_path": "Data/5hk7-b79m_medicare_spending_per_beneficiary_hospital_additional_decimal_places.csv",
+      "row_count": 2974,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:46.668897+00:00"
+    },
+    "yq43-i98g": {
+      "dataset_id": "yq43-i98g",
+      "title": "Hospital-Acquired Condition (HAC) Reduction Program",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/74be67fd6833391f578abb5605d03ce6_1770163605/FY_2026_HAC_Reduction_Program_Hospital.csv",
+      "output_path": "Data/yq43-i98g_hospital_acquired_condition_hac_reduction_program.csv",
+      "row_count": 3055,
+      "column_count": 36,
+      "processed_at": "2026-06-16T16:40:46.669014+00:00"
+    },
+    "yizn-abxn": {
+      "dataset_id": "yizn-abxn",
+      "title": "Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey for hospital outpatient departments - Facility",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/9189f27bb8ab7a4ff8919bdc682bf79a_1777413956/OQR_OAS_CAHPS_BY_HOSPITAL.csv",
+      "output_path": "Data/yizn-abxn_outpatient_and_ambulatory_surgery_consumer_assessment_of_healthcare_providers_an.csv",
+      "row_count": 92560,
+      "column_count": 20,
+      "processed_at": "2026-06-16T16:40:46.674160+00:00"
+    },
+    "k653-4ka8": {
+      "dataset_id": "k653-4ka8",
+      "title": "Safety and Healthcare-Associated Infection Measures - PPS-Exempt Cancer Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d24fd9fa17ad5673de9cf6220c1c7a5a_1776974812/PCH_HEALTHCARE_ASSOCIATED_INFECTIONS_HOSPITAL.csv",
+      "output_path": "Data/k653-4ka8_safety_and_healthcare_associated_infection_measures_pps_exempt_cancer_hospital.csv",
+      "row_count": 308,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:46.677667+00:00"
+    },
+    "iy27-wz37": {
+      "dataset_id": "iy27-wz37",
+      "title": "Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/155aff6db1e04cbbe1676ce459d71053_1776974814/PCH_HCAHPS_HOSPITAL.csv",
+      "output_path": "Data/iy27-wz37_patient_survey_pch_hcahps_pps_exempt_cancer_hospital_hospital.csv",
+      "row_count": 748,
+      "column_count": 22,
+      "processed_at": "2026-06-16T16:40:46.697894+00:00"
+    },
+    "9g7e-btyt": {
+      "dataset_id": "9g7e-btyt",
+      "title": "Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/51dabafd670b6379256fc111bcbec8b4_1776974817/PCH_HCAHPS_NATIONAL.csv",
+      "output_path": "Data/9g7e-btyt_patient_survey_pch_hcahps_pps_exempt_cancer_hospital_national.csv",
+      "row_count": 51,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:46.701450+00:00"
+    },
+    "dgck-syfz": {
+      "dataset_id": "dgck-syfz",
+      "title": "Patient survey (HCAHPS) - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/78a50346fbe828ea0ce2837847af6a7c_1777413952/HCAHPS-Hospital.csv",
+      "output_path": "Data/dgck-syfz_patient_survey_hcahps_hospital.csv",
+      "row_count": 325856,
+      "column_count": 22,
+      "processed_at": "2026-06-16T16:40:46.902294+00:00"
+    },
+    "qatj-nmws": {
+      "dataset_id": "qatj-nmws",
+      "title": "Patient Survey (PCH - HCAHPS) PPS-Exempt Cancer Hospital - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/f1d65b1e3b562b932fd3827c7783ea35_1776974819/PCH_HCAHPS_STATE.csv",
+      "output_path": "Data/qatj-nmws_patient_survey_pch_hcahps_pps_exempt_cancer_hospital_state.csv",
+      "row_count": 2856,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:47.028830+00:00"
+    },
+    "su9h-3pvj": {
+      "dataset_id": "su9h-3pvj",
+      "title": "Hospital Value-Based Purchasing (HVBP) - Efficiency Scores",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/46325dbbe6d2f654ecbb5046059c664e_1770163621/hvbp_efficiency_and_cost_reduction.csv",
+      "output_path": "Data/su9h-3pvj_hospital_value_based_purchasing_hvbp_efficiency_scores.csv",
+      "row_count": 2455,
+      "column_count": 15,
+      "processed_at": "2026-06-16T16:40:47.075118+00:00"
+    },
+    "ypbt-wvdk": {
+      "dataset_id": "ypbt-wvdk",
+      "title": "Hospital Value-Based Purchasing (HVBP) - Total Performance Score",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/5551d4839c1dd75e3f7fe1310a1e2369_1770163628/hvbp_tps.csv",
+      "output_path": "Data/ypbt-wvdk_hospital_value_based_purchasing_hvbp_total_performance_score.csv",
+      "row_count": 2455,
+      "column_count": 17,
+      "processed_at": "2026-06-16T16:40:47.082739+00:00"
+    },
+    "pudb-wetr": {
+      "dataset_id": "pudb-wetr",
+      "title": "Hospital Value-Based Purchasing (HVBP) - Clinical Outcomes Domain Scores",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/f5c74a8e8a0f2017f6e13b6fc517ae4e_1770163619/hvbp_clinical_outcomes.csv",
+      "output_path": "Data/pudb-wetr_hospital_value_based_purchasing_hvbp_clinical_outcomes_domain_scores.csv",
+      "row_count": 2455,
+      "column_count": 50,
+      "processed_at": "2026-06-16T16:40:47.108230+00:00"
+    },
+    "q9vs-r7wp": {
+      "dataset_id": "q9vs-r7wp",
+      "title": "Inpatient Psychiatric Facility Quality Measure Data - by Facility",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/e56cdbea2d002358610ebdb957cb35de_1777413960/IPFQR_QualityMeasures_Facility.csv",
+      "output_path": "Data/q9vs-r7wp_inpatient_psychiatric_facility_quality_measure_data_by_facility.csv",
+      "row_count": 1424,
+      "column_count": 78,
+      "processed_at": "2026-06-16T16:40:47.124506+00:00"
+    },
+    "dgmq-aat3": {
+      "dataset_id": "dgmq-aat3",
+      "title": "Hospital Value-Based Purchasing (HVBP) - Safety",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/33e26123c259ca779642b0d61b2e82f5_1777392336/hvbp_safety.csv",
+      "output_path": "Data/dgmq-aat3_hospital_value_based_purchasing_hvbp_safety.csv",
+      "row_count": 2455,
+      "column_count": 58,
+      "processed_at": "2026-06-16T16:40:47.133148+00:00"
+    },
+    "avtz-f2ge": {
+      "dataset_id": "avtz-f2ge",
+      "title": "Hospital Value-Based Purchasing (HVBP) - Person and Community Engagement Domain Scores (HCAHPS)",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/ccc6534894a9bfe22b5f986260ed359e_1770163624/hvbp_person_and_community_engagement.csv",
+      "output_path": "Data/avtz-f2ge_hospital_value_based_purchasing_hvbp_person_and_community_engagement_domain_scor.csv",
+      "row_count": 2455,
+      "column_count": 74,
+      "processed_at": "2026-06-16T16:40:47.135930+00:00"
+    },
+    "s5xg-sys6": {
+      "dataset_id": "s5xg-sys6",
+      "title": "Inpatient Psychiatric Facility Quality Measure Data - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/463e16600bec8c0aeb75ebfaef253ab7_1776974836/IPFQR_QualityMeasures_National.csv",
+      "output_path": "Data/s5xg-sys6_inpatient_psychiatric_facility_quality_measure_data_national.csv",
+      "row_count": 1,
+      "column_count": 56,
+      "processed_at": "2026-06-16T16:40:47.138863+00:00"
+    },
+    "9n3s-kdb3": {
+      "dataset_id": "9n3s-kdb3",
+      "title": "Hospital Readmissions Reduction Program",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/a171bc36c488d3e0dc33ec63abb469a6_1770163617/FY_2026_Hospital_Readmissions_Reduction_Program_Hospital.csv",
+      "output_path": "Data/9n3s-kdb3_hospital_readmissions_reduction_program.csv",
+      "row_count": 18330,
+      "column_count": 12,
+      "processed_at": "2026-06-16T16:40:47.142115+00:00"
+    },
+    "dc76-gh7x": {
+      "dataset_id": "dc76-gh7x",
+      "title": "Inpatient Psychiatric Facility Quality Measure Data - by State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/aaf5b6168e889e217580d86b5c443c6d_1776974838/IPFQR_QualityMeasures_State.csv",
+      "output_path": "Data/dc76-gh7x_inpatient_psychiatric_facility_quality_measure_data_by_state.csv",
+      "row_count": 52,
+      "column_count": 44,
+      "processed_at": "2026-06-16T16:40:47.175885+00:00"
+    },
+    "4j6d-yzce": {
+      "dataset_id": "4j6d-yzce",
+      "title": "Measure Dates",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/633113381312e1fa86c8e0ba8b14ed0f_1776974840/Measure_Dates.csv",
+      "output_path": "Data/4j6d-yzce_measure_dates.csv",
+      "row_count": 172,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:47.180191+00:00"
+    },
+    "rrqw-56er": {
+      "dataset_id": "rrqw-56er",
+      "title": "Medicare Spending Per Beneficiary - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/69874ce604586980ac088283c1b35095_1777413962/Medicare_Hospital_Spending_Per_Patient-Hospital.csv",
+      "output_path": "Data/rrqw-56er_medicare_spending_per_beneficiary_hospital.csv",
+      "row_count": 4628,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:47.333295+00:00"
+    },
+    "nrth-mfg3": {
+      "dataset_id": "nrth-mfg3",
+      "title": "Medicare Hospital Spending by Claim",
+      "modified": "2026-01-26",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/1f8cde9e222d5d49f88a894bcf7a8981_1770163638/Medicare_Hospital_Spending_by_Claim.csv",
+      "output_path": "Data/nrth-mfg3_medicare_hospital_spending_by_claim.csv",
+      "row_count": 63646,
+      "column_count": 13,
+      "processed_at": "2026-06-16T16:40:47.381511+00:00"
+    },
+    "di9i-zzrc": {
+      "dataset_id": "di9i-zzrc",
+      "title": "Outpatient Imaging Efficiency - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/78172a595e76dc064ea87884c5aea1f8_1776974851/Outpatient_Imaging_Efficiency-National.csv",
+      "output_path": "Data/di9i-zzrc_outpatient_imaging_efficiency_national.csv",
+      "row_count": 4,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:47.510799+00:00"
+    },
+    "if5v-4x48": {
+      "dataset_id": "if5v-4x48",
+      "title": "Outpatient Imaging Efficiency - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/6fb7a772c39e34e630e7e97ec4887263_1776974853/Outpatient_Imaging_Efficiency-State.csv",
+      "output_path": "Data/if5v-4x48_outpatient_imaging_efficiency_state.csv",
+      "row_count": 224,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:47.511257+00:00"
+    },
+    "3n5g-6b7f": {
+      "dataset_id": "3n5g-6b7f",
+      "title": "Medicare Spending Per Beneficiary - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/ff15a8451b83ebc70b85a5c0e870a751_1776974845/Medicare_Hospital_Spending_Per_Patient-National.csv",
+      "output_path": "Data/3n5g-6b7f_medicare_spending_per_beneficiary_national.csv",
+      "row_count": 1,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:47.515012+00:00"
+    },
+    "isrn-hqyy": {
+      "dataset_id": "isrn-hqyy",
+      "title": "Timely and Effective Care - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/b298b4a8c05addc75d1e9c9c9b2e4706_1776974857/Timely_and_Effective_Care-National.csv",
+      "output_path": "Data/isrn-hqyy_timely_and_effective_care_national.csv",
+      "row_count": 45,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:47.525932+00:00"
+    },
+    "rs6n-9qwg": {
+      "dataset_id": "rs6n-9qwg",
+      "title": "Medicare Spending Per Beneficiary - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/b53c8e7d24557eb1e898557e4c7d7484_1776974847/Medicare_Hospital_Spending_Per_Patient-State.csv",
+      "output_path": "Data/rs6n-9qwg_medicare_spending_per_beneficiary_state.csv",
+      "row_count": 56,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:47.538621+00:00"
+    },
+    "apyc-v239": {
+      "dataset_id": "apyc-v239",
+      "title": "Timely and Effective Care - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/c4f74a440cc6ce4ed941fa3c9de2ab58_1776974859/Timely_and_Effective_Care-State.csv",
+      "output_path": "Data/apyc-v239_timely_and_effective_care_state.csv",
+      "row_count": 1736,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:47.540023+00:00"
+    },
+    "wkfw-kthe": {
+      "dataset_id": "wkfw-kthe",
+      "title": "Outpatient Imaging Efficiency - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d0134a9a89e59d49426cf5a2ad063b60_1777413963/Outpatient_Imaging_Efficiency-Hospital.csv",
+      "output_path": "Data/wkfw-kthe_outpatient_imaging_efficiency_hospital.csv",
+      "row_count": 18512,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:47.630908+00:00"
+    },
+    "cvcs-xecj": {
+      "dataset_id": "cvcs-xecj",
+      "title": "Unplanned Hospital Visits - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d30b0557f1d06bee1d5646d2eaede709_1776974864/Unplanned_Hospital_Visits-National.csv",
+      "output_path": "Data/cvcs-xecj_unplanned_hospital_visits_national.csv",
+      "row_count": 14,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:47.710573+00:00"
+    },
+    "4gkm-5ypv": {
+      "dataset_id": "4gkm-5ypv",
+      "title": "Unplanned Hospital Visits - State",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/73ce05bc6ecbb5def0e859818a906f7b_1776974867/Unplanned_Hospital_Visits-State.csv",
+      "output_path": "Data/4gkm-5ypv_unplanned_hospital_visits_state.csv",
+      "row_count": 784,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:47.711256+00:00"
+    },
+    "yv7e-xc69": {
+      "dataset_id": "yv7e-xc69",
+      "title": "Timely and Effective Care - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/0437b5494ac61507ad90f2af6b8085a7_1777413965/Timely_and_Effective_Care-Hospital.csv",
+      "output_path": "Data/yv7e-xc69_timely_and_effective_care_hospital.csv",
+      "row_count": 138173,
+      "column_count": 16,
+      "processed_at": "2026-06-16T16:40:47.731029+00:00"
+    },
+    "6qxe-iqz8": {
+      "dataset_id": "6qxe-iqz8",
+      "title": "Veterans Health Administration Behavioral Health Data",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/0742f326b7a19b57bc01136b2cd8b7b6_1776974869/VA_IPF.csv",
+      "output_path": "Data/6qxe-iqz8_veterans_health_administration_behavioral_health_data.csv",
+      "row_count": 660,
+      "column_count": 16,
+      "processed_at": "2026-06-16T16:40:47.736590+00:00"
+    },
+    "uyx4-5s7f": {
+      "dataset_id": "uyx4-5s7f",
+      "title": "Veterans Health Administration Provider Level Data",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/9cea8696850b78e02559183bd6071fd6_1776974873/Veterans_Health_Administration_Provider_Level_Data.csv",
+      "output_path": "Data/uyx4-5s7f_veterans_health_administration_provider_level_data.csv",
+      "row_count": 132,
+      "column_count": 13,
+      "processed_at": "2026-06-16T16:40:47.746662+00:00"
+    },
+    "bzsr-4my4": {
+      "dataset_id": "bzsr-4my4",
+      "title": "Data Updates",
+      "modified": "2026-03-24",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/05135bad92a4af261917a5061f921c84_1776974874/Data_Updates_April_2026.csv",
+      "output_path": "Data/bzsr-4my4_data_updates.csv",
+      "row_count": 1153,
+      "column_count": 4,
+      "processed_at": "2026-06-16T16:40:47.755616+00:00"
+    },
+    "ptds-r8im": {
+      "dataset_id": "ptds-r8im",
+      "title": "Veterans Health Administration Timely and Effective Care Data",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/07084088a9de9e44c51bef291a4e163a_1776974871/VA_TE.csv",
+      "output_path": "Data/ptds-r8im_veterans_health_administration_timely_and_effective_care_data.csv",
+      "row_count": 1452,
+      "column_count": 17,
+      "processed_at": "2026-06-16T16:40:47.797465+00:00"
+    },
+    "nrdb-3fcy": {
+      "dataset_id": "nrdb-3fcy",
+      "title": "Maternal Health - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/5a4754b088fdb10d2ae278ef215925a7_1777413969/Maternal_Health-Hospital.csv",
+      "output_path": "Data/nrdb-3fcy_maternal_health_hospital.csv",
+      "row_count": 17959,
+      "column_count": 15,
+      "processed_at": "2026-06-16T16:40:47.993713+00:00"
+    },
+    "632h-zaca": {
+      "dataset_id": "632h-zaca",
+      "title": "Unplanned Hospital Visits - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/30edc1d0417a34b58affcc2495a02b0a_1777413968/Unplanned_Hospital_Visits-Hospital.csv",
+      "output_path": "Data/632h-zaca_unplanned_hospital_visits_hospital.csv",
+      "row_count": 67088,
+      "column_count": 20,
+      "processed_at": "2026-06-16T16:40:47.995486+00:00"
+    },
+    "qigt-w5cx": {
+      "dataset_id": "qigt-w5cx",
+      "title": "Palliative Care - PPS-Exempt Cancer Hospital - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/b19666c7d9f040b0fffd9c7135a7d92d_1776974882/PCH_Palliative_Care_NATIONAL.csv",
+      "output_path": "Data/qigt-w5cx_palliative_care_pps_exempt_cancer_hospital_national.csv",
+      "row_count": 4,
+      "column_count": 5,
+      "processed_at": "2026-06-16T16:40:48.025586+00:00"
+    },
+    "97xg-v3wv": {
+      "dataset_id": "97xg-v3wv",
+      "title": "Rural Emergency Hospital Timely and Effective Care - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/325633e3e81e17de313537518fdca092_1776974886/REH_Timely_and_Effective_Care-Hospital.csv",
+      "output_path": "Data/97xg-v3wv_rural_emergency_hospital_timely_and_effective_care_hospital.csv",
+      "row_count": 164,
+      "column_count": 16,
+      "processed_at": "2026-06-16T16:40:48.032309+00:00"
+    },
+    "qoeg-w7ck": {
+      "dataset_id": "qoeg-w7ck",
+      "title": "Palliative Care - PPS-Exempt Cancer Hospital - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/2d420234bc6bcc963c6c374d91b0ed90_1776974880/PCH_Palliative_Care_HOSPITAL.csv",
+      "output_path": "Data/qoeg-w7ck_palliative_care_pps_exempt_cancer_hospital_hospital.csv",
+      "row_count": 44,
+      "column_count": 15,
+      "processed_at": "2026-06-16T16:40:48.053441+00:00"
+    },
+    "d2k3-k3ac": {
+      "dataset_id": "d2k3-k3ac",
+      "title": "Rural Emergency Hospital Timely and Effective Care - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/3e7a7fe925204d9f476690ad30ffcb28_1776974888/REH_Timely_and_Effective_Care-National.csv",
+      "output_path": "Data/d2k3-k3ac_rural_emergency_hospital_timely_and_effective_care_national.csv",
+      "row_count": 8,
+      "column_count": 8,
+      "processed_at": "2026-06-16T16:40:48.077194+00:00"
+    },
+    "7peb-i4pi": {
+      "dataset_id": "7peb-i4pi",
+      "title": "Rural Emergency Hospital Outpatient Imaging Efficiency - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/1a7240761452e8430813299b2e5b28e1_1776974891/REH_Outpatient_Imaging_Efficiency-Hospital.csv",
+      "output_path": "Data/7peb-i4pi_rural_emergency_hospital_outpatient_imaging_efficiency_hospital.csv",
+      "row_count": 41,
+      "column_count": 14,
+      "processed_at": "2026-06-16T16:40:48.094727+00:00"
+    },
+    "hbf-map": {
+      "dataset_id": "hbf-map",
+      "title": "Birthing Friendly Hospitals with Geocoded Addresses",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/e7f75e0803a17e22c4e26acf2183e622_1778277932/Birthing_Friendly_Hospitals_Geocoded.csv",
+      "output_path": "Data/hbf-map_birthing_friendly_hospitals_with_geocoded_addresses.csv",
+      "row_count": 2263,
+      "column_count": 7,
+      "processed_at": "2026-06-16T16:40:48.120161+00:00"
+    },
+    "f4ga-b9gx": {
+      "dataset_id": "f4ga-b9gx",
+      "title": "Promoting Interoperability - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/5462b19a756c53c1becccf13787d9157_1777413973/Promoting_Interoperability-Hospital.csv",
+      "output_path": "Data/f4ga-b9gx_promoting_interoperability_hospital.csv",
+      "row_count": 4628,
+      "column_count": 12,
+      "processed_at": "2026-06-16T16:40:48.124995+00:00"
+    },
+    "zt3q-3e1z": {
+      "dataset_id": "zt3q-3e1z",
+      "title": "Rural Emergency Hospital Outpatient Imaging Efficiency - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/400efdf48b2a73bfef6217d28bf082e3_1776974893/REH_Outpatient_Imaging_Efficiency-National.csv",
+      "output_path": "Data/zt3q-3e1z_rural_emergency_hospital_outpatient_imaging_efficiency_national.csv",
+      "row_count": 1,
+      "column_count": 6,
+      "processed_at": "2026-06-16T16:40:48.133813+00:00"
+    },
+    "zez1-ka2w": {
+      "dataset_id": "zez1-ka2w",
+      "title": "Rural Emergency Hospital Unplanned Hospital Visits - Hospital",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/8058b83869a5ba155b84c3227e60f61c_1776974895/REH_Unplanned_Hospital_Visits-Hospital.csv",
+      "output_path": "Data/zez1-ka2w_rural_emergency_hospital_unplanned_hospital_visits_hospital.csv",
+      "row_count": 41,
+      "column_count": 18,
+      "processed_at": "2026-06-16T16:40:48.137486+00:00"
+    },
+    "uk3n-au7a": {
+      "dataset_id": "uk3n-au7a",
+      "title": "Rural Emergency Hospital Unplanned Hospital Visits - National",
+      "modified": "2026-04-21",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/ab50380fe5f8578c9b07e118dcdc43e4_1776974897/REH_Unplanned_Hospital_Visits-National.csv",
+      "output_path": "Data/uk3n-au7a_rural_emergency_hospital_unplanned_hospital_visits_national.csv",
+      "row_count": 1,
+      "column_count": 10,
+      "processed_at": "2026-06-16T16:40:48.147055+00:00"
+    },
+    "mxtu-43qs": {
+      "dataset_id": "mxtu-43qs",
+      "title": "Patient-Reported Outcomes - Hospital",
+      "modified": "2026-04-28",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/60ee1962356ca17e50e12f95d2871b46_1777413971/PATIENT_REPORTED_OUTCOMES_FACILITY.csv",
+      "output_path": "Data/mxtu-43qs_patient_reported_outcomes_hospital.csv",
+      "row_count": 4628,
+      "column_count": 15,
+      "processed_at": "2026-06-16T16:40:48.150215+00:00"
+    }
+  },
+  "last_run_at": "2026-06-16T16:40:48.151447+00:00"
+}
