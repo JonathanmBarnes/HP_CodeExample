@@ -25,6 +25,8 @@ METADATA_DIR = ROOT / "Meta"
 METADATA_PATH = METADATA_DIR / "cms_hospital_metadata.json"
 
 REQUEST_TIMEOUT_SECONDS = 30
+
+# Operations IO bounded, threads avoid memory overhead.
 MAX_WORKERS = min(8, (os.cpu_count() or 4) * 2)
 
 
@@ -61,18 +63,16 @@ def fetch_metastore() -> list[dict[str, Any]]:
 
     return data
 
-
+# Allow for changing later
 def is_hospital_dataset(record: dict[str, Any]) -> bool:
     themes = record.get("theme", [])
     return "Hospitals" in themes
 
-
-
 def normalize_name(value: str, fallback: str, max_length: int | None = None) -> str:
     value = unicodedata.normalize("NFKD", value)
-    value = value.replace("’", "").replace("'", "")
-    value = re.sub(r"[^0-9a-zA-Z]+", "_", value)
-    value = re.sub(r"_+", "_", value)
+    value = value.replace("’", "").replace("'", "") # Explicitly strip apostrophes (like the prompt's "Patients’" example) before
+    value = re.sub(r"[^0-9a-zA-Z]+", "_", value) # replacing remaining special characters and spaces with snake_case underscores.
+    value = re.sub(r"_+", "_", value)  # Deduplicate consecutive underscores (e.g., "facility__linear" becomes "facility_linear")
     value = value.strip("_").lower()
 
     if max_length is not None:
@@ -230,9 +230,12 @@ def process_dataset(job: DatasetJob) -> ProcessResult:
 
         download_file(job.download_url, raw_temp_path)
 
+
+        # Read as strings; no stupid parsing errors from mixed types.
         df = pl.read_csv(raw_temp_path, infer_schema_length=0)
         df.columns = make_unique_column_names(df.columns)
 
+        # Failure during write won't leave corrupt file behind, temp file will be cleaned up.
         df.write_csv(cleaned_temp_path)
         cleaned_temp_path.replace(job.output_path)
 
